@@ -63,3 +63,8 @@ public interface CardPaymentService {
 ```
 
 일반적으로 카드는 결제가 있으면 반드시 취소 기능도 있어야 한다. 다양한 카드사들도 당연히 결제 취소 기능이 있을 것이다. 이처럼 인터페이스가 ‘카드 결제’라는 하나의 책임을 가질지라도 카드 결제와 관련된 다양한 메소드가 존재할 수 있음을 확인할 수 있다.
+
+출처
+- https://www.popit.kr/spring-oop-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EC%98%88%EC%A0%9C1-service-serviceimpl-%EA%B5%AC%EC%A1%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0/
+
+- https://hyunsoori.tistory.com/11
